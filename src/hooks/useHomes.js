@@ -19,7 +19,7 @@ export function useHomes() {
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    fetch('/bmn_all.json')
+    fetch(import.meta.env.BASE_URL + 'bmn_all.json')
       .then((r) => r.json())
       .then((data) => {
         setHomes(data)
